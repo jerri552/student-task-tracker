@@ -13,9 +13,9 @@ def home():
 
     items = "".join(f"<li>{task}</li>" for task in tasks)
     return f"""
-    <html><head><title>Student Task Tracker Version 2git status</title></head>
+    <html><head><title>Student Task Tracker</title></head>
     <body style='font-family:Arial; margin:40px'>
-      <h1>Student Task Tracker</h1>
+      <h1>Student Task Tracker - Version 2</h1>
       <form method='post'>
         <input name='task' placeholder='Enter a task' required>
         <button type='submit'>Add Task</button>
